@@ -53,6 +53,7 @@ Name[sr@latin]=K‑pasijans
 Name[sv]=Patiens
 Name[tr]=KPatience
 Name[uk]=Пасьянс
+Name[uz]=KPatience
 Name[wa]=KPacyince
 Name[zh_CN]=KPatience
 Name[zh_TW]=KPatience 接龍
@@ -126,6 +127,7 @@ GenericName[tg]=Бозии Пасянси Кортӣ
 GenericName[tr]=Sabır Kart Oyunu
 GenericName[ug]=سەۋر تاقەت كارتا ئويۇنى
 GenericName[uk]=Гра картами у пасьянс
+GenericName[uz]=Pasyans karta öyini
 GenericName[wa]=Cwårdjeu d' pacyince
 GenericName[xh]=Ikhadi lomdlalo wokunyamezela
 GenericName[zh_CN]=考验耐心的牌类游戏
@@ -172,6 +174,7 @@ Comment[sv]=Patienskortspel
 Comment[tr]=Solitaire kart oyunu
 Comment[ug]=قەغەز قارتا ئويۇنى
 Comment[uk]=Карткова гра у пасьянс
+Comment[uz]=Soliter karta öyini
 Comment[zh_CN]=纸牌游戏
 Comment[zh_TW]=接龍卡片遊戲
 Categories=Qt;KDE;Game;CardGame;
@@ -207,6 +210,7 @@ Keywords[sr@latin]=Aces up;baker's dozen;castle;forty and eight;forty-eight;free
 Keywords[sv]=Idioten;tretton högar;slott;fyrtio och åtta;fyrtio-åtta;kungen;guld;farfarpatiens;farfarsklocka;normandie;klondike;mod3;följa john;spindel;yukon;
 Keywords[tr]=aces up;aslar yukarı;baker's dozen;fırıncı düzinesi;castle;kale;forty and eight;forty-eight;kırk sekiz;freecell;özgür hücre;gold;altın;grandfather;büyükbaba;grandfather's clock;büyükbabanın saati;gypsy;çingene;klondike;klondike;mod3;mod3;simple simon;basit simon;spider;örümcek;yukon;Yukon;normandy;
 Keywords[uk]=Aces up;baker's dozen;castle;forty and eight;forty-eight;freecell;gold;grandfather;grandfather's clock;normandy;klondike;mod3;simple simon;spider;yukon;тузи згори;дюжина пекаря;замок;сорок вісім;косинка;золото;дідусь;годинник дідуся;нормандія;клондайк;мод3;саймон-простак;павук;юкон;
+Keywords[uz]=Aces up;baker's dozen;castle;forty and eight;freecell;gold;grandfather;normandy;klondike;mod3;simple simon;spider;yukon;
 Actions=aces;bakersdozen;castle;fortyeight;freecell;golf;grandfather;grandfathersclock;klondike;mod3;normandy;simplesimon;spider;yukon;
 
 [Desktop Action aces]
@@ -239,6 +243,7 @@ Name[sr@latin]=Asovi gore
 Name[sv]=Idioten
 Name[tr]=Aslar Yukarı
 Name[uk]=Тузи вгору
+Name[uz]=Aces Up
 Exec=kpat --gametype "aces up"
 
 [Desktop Action bakersdozen]
@@ -271,6 +276,7 @@ Name[sr@latin]=Pekarsko tuce
 Name[sv]=Tretton högar
 Name[tr]=Fırıncı Düzinesi
 Name[uk]=Чортова дюжина
+Name[uz]=Baker's Dozen
 Exec=kpat --gametype "baker's dozen"
 
 [Desktop Action castle]
@@ -314,6 +320,7 @@ Name[sr@latin]=Zamak
 Name[sv]=Slott
 Name[tr]=Kale
 Name[uk]=Замок
+Name[uz]=Qalʼa
 Name[wa]=Tchestea
 Exec=kpat --gametype castle
 
@@ -347,6 +354,7 @@ Name[sr@latin]=Četrdeset i osam
 Name[sv]=Fyrtio och åtta
 Name[tr]=Kırk ve Sekiz
 Name[uk]=Сорок та Вісім
+Name[uz]=Forty & Eight
 Exec=kpat --gametype "forty & eight"
 
 [Desktop Action freecell]
@@ -380,6 +388,7 @@ Name[sr@latin]=Frisel
 Name[sv]=Kungen
 Name[tr]=Freecell
 Name[uk]=Косинка
+Name[uz]=Freecell
 Exec=kpat --gametype freecell
 
 [Desktop Action golf]
@@ -412,6 +421,7 @@ Name[sr@latin]=Golf
 Name[sv]=Golf
 Name[tr]=Golf
 Name[uk]=Гольф
+Name[uz]=Golf
 Exec=kpat --gametype golf
 
 [Desktop Action grandfather]
@@ -444,6 +454,7 @@ Name[sr@latin]=Deda
 Name[sv]=Farfarpatiens
 Name[tr]=Büyükbaba
 Name[uk]=Дідусь
+Name[uz]=Bobo
 Exec=kpat --gametype grandfather
 
 [Desktop Action grandfathersclock]
@@ -477,6 +488,7 @@ Name[sv]=Farfarsklocka
 Name[tr]=Büyükbabanın Saati
 Name[ug]=G
 Name[uk]=Годинник дідуся
+Name[uz]=Boboning soati
 Exec=kpat --gametype "grandfather's clock"
 
 [Desktop Action klondike]
@@ -509,6 +521,7 @@ Name[sr@latin]=Klondajk
 Name[sv]=Klondike
 Name[tr]=Klondike
 Name[uk]=Клондайк
+Name[uz]=Klondike
 Exec=kpat --gametype klondike
 
 [Desktop Action mod3]
@@ -542,6 +555,7 @@ Name[sr@latin]=Mod‑3
 Name[sv]=Mod3
 Name[tr]=Mod3
 Name[uk]=Mod3
+Name[uz]=Mod3
 Exec=kpat --gametype mod3
 
 [Desktop Action normandy]
@@ -575,6 +589,7 @@ Name[sr@latin]=Normandija
 Name[sv]=Normandie
 Name[tr]=Normandy
 Name[uk]=Нормандія
+Name[uz]=Normandiya
 Exec=kpat --gametype normandy
 
 [Desktop Action simplesimon]
@@ -607,6 +622,7 @@ Name[sr@latin]=Prosti sajmon
 Name[sv]=Följa John
 Name[tr]=Basit Simon
 Name[uk]=Простак Саймон
+Name[uz]=Simple Simon
 Exec=kpat --gametype "simple simon"
 
 [Desktop Action spider]
@@ -651,6 +667,7 @@ Name[sv]=Spindel
 Name[tr]=Örümcek
 Name[ug]=ئۆمۈچۈك
 Name[uk]=Павук
+Name[uz]=Örgimçak
 Exec=kpat --gametype spider
 
 [Desktop Action yukon]
@@ -685,4 +702,5 @@ Name[sv]=Yukon
 Name[tr]=Yukon
 Name[ug]=يۇكون
 Name[uk]=Юкон
+Name[uz]=Yukon
 Exec=kpat --gametype yukon
