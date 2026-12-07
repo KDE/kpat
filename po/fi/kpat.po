@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kpat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-15 00:42+0000\n"
-"PO-Revision-Date: 2026-10-06 17:12+0300\n"
+"PO-Revision-Date: 2026-11-18 11:19+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -175,19 +175,19 @@ msgstr "&Bizilizin valinnat"
 #, kde-format
 msgctxt "@item:inmenu bizilizi option"
 msgid "23 Covered Cards"
-msgstr ""
+msgstr "23 piilokorttia"
 
 #: bizilizi.cpp:206
 #, kde-format
 msgctxt "@item:inmenu bizilizi option"
 msgid "24 Covered Cards"
-msgstr ""
+msgstr "24 piilokorttia"
 
 #: bizilizi.cpp:210
 #, kde-format
 msgctxt "@title:menu"
 msgid "Pool Analysis"
-msgstr ""
+msgstr "Analyysi"
 
 #: bizilizi.cpp:211
 #, kde-format
@@ -255,11 +255,11 @@ msgstr "Bizilizi"
 
 #: bizilizi.cpp:920
 msgid "Bizilizi (23 Covered)"
-msgstr ""
+msgstr "Bizilizi (23 piilokorttia)"
 
 #: bizilizi.cpp:921
 msgid "Bizilizi (24 Covered)"
-msgstr ""
+msgstr "Bizilizi (24 piilokorttia)"
 
 #: castle.cpp:319
 msgid "Castle"
