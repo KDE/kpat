@@ -7,13 +7,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2006, 2007, 2008, 2009, 2010, 2024.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2010, 2012.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kpat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-15 00:42+0000\n"
-"PO-Revision-Date: 2024-05-26 20:53+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +40,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:menu"
 msgid "Popular Variant Presets"
-msgstr "Populāru variantu priekšiestatījums"
+msgstr "Populāru variantu sagataves"
 
 #: bakersdozen.cpp:70
 #, kde-format
@@ -158,102 +159,100 @@ msgid "Baker's Dozen (Custom)"
 msgstr "Beikera ducis (pielāgots)"
 
 #: bizilizi.cpp:204
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Klondike &Options"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Bizilizi &Options"
-msgstr "Kl&ondaikas iespējas"
+msgstr "Bizilizi &opcijas"
 
 #: bizilizi.cpp:205
 #, kde-format
 msgctxt "@item:inmenu bizilizi option"
 msgid "23 Covered Cards"
-msgstr ""
+msgstr "23 aizsegtas kārtis"
 
 #: bizilizi.cpp:206
 #, kde-format
 msgctxt "@item:inmenu bizilizi option"
 msgid "24 Covered Cards"
-msgstr ""
+msgstr "24 aizsegtas kārtis"
 
 #: bizilizi.cpp:210
 #, kde-format
 msgctxt "@title:menu"
 msgid "Pool Analysis"
-msgstr ""
+msgstr "Kopas analīze"
 
 #: bizilizi.cpp:211
 #, kde-format
 msgctxt "@item:inmenu analysis option"
 msgid "Off"
-msgstr ""
+msgstr "Izslēgta"
 
 #: bizilizi.cpp:212
 #, kde-format
 msgctxt "@item:inmenu analysis option"
 msgid "Instant"
-msgstr ""
+msgstr "Tūlītēja"
 
 #: bizilizi.cpp:213
 #, kde-format
 msgctxt "@item:inmenu analysis option"
 msgid "Wait 4"
-msgstr ""
+msgstr "Gaidīt 4"
 
 #: bizilizi.cpp:214
 #, kde-format
 msgctxt "@item:inmenu analysis option"
 msgid "Wait 10"
-msgstr ""
+msgstr "Gaidīt 10"
 
 #: bizilizi.cpp:215
 #, kde-format
 msgctxt "@item:inmenu analysis option"
 msgid "Wait 18"
-msgstr ""
+msgstr "Gaidīt 18"
 
 #: bizilizi.cpp:219
 #, kde-format
 msgctxt "@title:menu"
 msgid "Delayed Hints"
-msgstr ""
+msgstr "Aizkavēti padomi"
 
 #: bizilizi.cpp:220
 #, kde-format
 msgctxt "@item:inmenu ridehints option"
 msgid "Off"
-msgstr ""
+msgstr "Izslēgti"
 
 #: bizilizi.cpp:221
 #, kde-format
 msgctxt "@item:inmenu ridehints option"
 msgid "6 Seconds"
-msgstr ""
+msgstr "6 sekundes"
 
 #: bizilizi.cpp:222
 #, kde-format
 msgctxt "@item:inmenu ridehints option"
 msgid "14 Seconds"
-msgstr ""
+msgstr "14 sekundes"
 
 #: bizilizi.cpp:223
 #, kde-format
 msgctxt "@item:inmenu ridehints option"
 msgid "22 Seconds"
-msgstr ""
+msgstr "22 sekundes"
 
 #: bizilizi.cpp:917
 msgid "Bizilizi"
-msgstr ""
+msgstr "Bizilizi"
 
 #: bizilizi.cpp:920
 msgid "Bizilizi (23 Covered)"
-msgstr ""
+msgstr "Bizilizi (23 aizsegtas)"
 
 #: bizilizi.cpp:921
 msgid "Bizilizi (24 Covered)"
-msgstr ""
+msgstr "Bizilizi (24 aizsegtas)"
 
 #: castle.cpp:319
 msgid "Castle"
@@ -413,7 +412,7 @@ msgstr "Pamata dalījums"
 #, kde-format
 msgctxt "@item:inmenu foundation deal"
 msgid "None"
-msgstr "Bez"
+msgstr "Nav"
 
 #: castle.cpp:401
 #, kde-format
@@ -472,7 +471,7 @@ msgstr "Atrisinātājs: nav iespējams noteikt, vai šī spēle ir uzvarama."
 #: dealer.cpp:943
 #, kde-format
 msgid "Congratulations! We have won."
-msgstr "Apsveicu! Mēs uzvarējām!"
+msgstr "Apsveicu! Mēs uzvarējām."
 
 #: dealer.cpp:945
 #, kde-format
@@ -487,7 +486,7 @@ msgstr "Atrisinātājs: šī spēle ir zaudēta."
 #: dealer.cpp:1374
 #, kde-format
 msgid "Solver: Calculating…"
-msgstr "Atrisinātājs: aprēķina..."
+msgstr "Atrisinātājs: aprēķina…"
 
 #: dealer.cpp:1781
 #, kde-format
@@ -518,7 +517,7 @@ msgstr "Četrdesmit un astoņi"
 
 #: freecell.cpp:308 freecell.cpp:314
 msgid "Freecell"
-msgstr "Brīvie laukumi"
+msgstr "Brīvās vietas"
 
 #: freecell.cpp:311
 msgid "Baker's Game"
@@ -562,7 +561,7 @@ msgstr "Četras vietas"
 #, kde-format
 msgctxt "@item:inmenu preset"
 msgid "Freecell"
-msgstr "Brīvie laukumi"
+msgstr "Brīvās vietas"
 
 #: freecell.cpp:352
 #, kde-format
@@ -607,19 +606,19 @@ msgstr "Dūži uz augšu"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Klondike &Options"
-msgstr "Kl&ondaikas iespējas"
+msgstr "Kl&ondaikas opcijas"
 
 #: klondike.cpp:136
 #, kde-format
 msgctxt "@item:inmenu klondike option"
 msgid "Draw 1"
-msgstr "1. dalījums"
+msgstr "Pa 1 kārtij"
 
 #: klondike.cpp:137
 #, kde-format
 msgctxt "@item:inmenu klondike option"
 msgid "Draw 3"
-msgstr "3. daļījums"
+msgstr "Pa 3 kārtīm"
 
 #: klondike.cpp:313
 msgid "Klondike"
@@ -627,11 +626,11 @@ msgstr "Klondaika"
 
 #: klondike.cpp:316
 msgid "Klondike (Draw 1)"
-msgstr "Klondaika (1. dalījums)"
+msgstr "Klondaika (pa 1 kārtij)"
 
 #: klondike.cpp:317
 msgid "Klondike (Draw 3)"
-msgstr "Klondaika (3. dalījums)"
+msgstr "Klondaika (pa 3 kārtīm)"
 
 #. i18n: ectx: Menu (move)
 #: kpatui.rc:23
@@ -649,13 +648,13 @@ msgstr "Galvenā rīkjosla"
 #, kde-format
 msgctxt "@info"
 msgid "Loading…"
-msgstr "Ielādē..."
+msgstr "Ielādē…"
 
 #: libkcardgame/kcardthemewidget.cpp:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Download New Card Decks…"
-msgstr "Lejupielādēt jaunas kāršu kavas..."
+msgstr "Lejupielādēt jaunas kāršu kavas…"
 
 #: main.cpp:89
 #, kde-format
@@ -734,7 +733,7 @@ msgstr "Marcus Meissner"
 #: main.cpp:103
 #, kde-format
 msgid "Shuffle algorithm for game numbers"
-msgstr "Spēļu numuru izvēles algoritms"
+msgstr "Spēļu numuru jaukšanas algoritms"
 
 #: main.cpp:104
 #, kde-format
@@ -754,7 +753,7 @@ msgstr "Stephan Kulow"
 #: main.cpp:105
 #, kde-format
 msgid "Rewrite and current maintainer"
-msgstr "Pārrakstīšana un pašreizējā uzturēšana"
+msgstr "Pārrakstīšana un pašreizējais uzturētājs"
 
 #: main.cpp:106
 #, kde-format
@@ -819,7 +818,7 @@ msgstr "Shlomi Fish"
 #: main.cpp:112
 #, kde-format
 msgid "Integration with Freecell Solver and further work"
-msgstr "Brīvo lauciņu atrisinātāja ieviešana un turpmākie darbi"
+msgstr "Integrācija ar „Freecell Solver“ un turpmākais darbs"
 
 #: main.cpp:113
 #, kde-format
@@ -829,22 +828,23 @@ msgstr "Michael Lang"
 #: main.cpp:120
 #, kde-format
 msgid "Try to find a solution to the given savegame"
-msgstr "Mēģini atrast saglabātās spēles risinājumu"
+msgstr "Mēģināt atrast risinājumu norādītajai saglabātajai spēlei"
 
 #: main.cpp:121
 #, kde-format
 msgid "Dealer to solve (debug)"
-msgstr "Dalītāja atrisināšana (atkļūdošana)"
+msgstr "Atrisināmais dalījums (atkļūdošana)"
 
 #: main.cpp:122
 #, kde-format
 msgid "Game range start (default 0:INT_MAX)"
-msgstr "Spēles diapazona sākums (noklusējuma 0:INT_MAX)"
+msgstr "Spēļu diapazona sākums (noklusējums 0:INT_MAX)"
 
 #: main.cpp:124
 #, kde-format
 msgid "Game range end (default start:start if start given)"
-msgstr "Spēles diapazona beigas (noklusējuma sākuma:sākuma, ja sākums ir dots)"
+msgstr ""
+"Spēļu diapazona beigas (noklusējums sākums:sākums, ja sākums ir norādīts)"
 
 #: main.cpp:127
 #, kde-format
@@ -858,12 +858,12 @@ msgstr ""
 #: main.cpp:129
 #, kde-format
 msgid "Directory with test cases"
-msgstr "Mape ar testa paraugiem"
+msgstr "Mape ar testa gadījumiem"
 
 #: main.cpp:130
 #, kde-format
 msgid "Generate random test cases"
-msgstr "Ģenerēt nejaušus testa paraugus"
+msgstr "Ģenerēt nejaušus testa gadījumus"
 
 #: main.cpp:131
 #, kde-format
@@ -880,7 +880,7 @@ msgstr ", "
 #, kde-format
 msgctxt "@action Start a new game of a different type"
 msgid "New &Game…"
-msgstr "&Jauna spēle..."
+msgstr "&Jauna spēle…"
 
 #: mainwindow.cpp:158
 #, kde-format
@@ -892,7 +892,7 @@ msgstr "Jauns &dalījums"
 #, kde-format
 msgctxt "@action Start a game by giving its particular number"
 msgid "New &Numbered Deal…"
-msgstr "Jauns &numurētais dalījums"
+msgstr "Jauns &numurēts dalījums…"
 
 #: mainwindow.cpp:169
 #, kde-format
@@ -925,7 +925,7 @@ msgctxt ""
 "@action Take one or more cards from the deck, flip them, and place them in "
 "play"
 msgid "Dra&w"
-msgstr "&Dalīt"
+msgstr "&Ņemt"
 
 #: mainwindow.cpp:232
 #, kde-format
@@ -1009,19 +1009,19 @@ msgstr "Pārvietot fokusu uz kārti zemāk"
 #, kde-format
 msgctxt "@action"
 msgid "Move Focus to Card Above"
-msgstr "Pārvietot fokusu uz kārti virs"
+msgstr "Pārvietot fokusu uz kārti augstāk"
 
 #: mainwindow.cpp:314
 #, kde-format
 msgctxt "@action"
 msgid "Cancel Focus"
-msgstr "Atsaukt fokusēšanos"
+msgstr "Atcelt fokusu"
 
 #: mainwindow.cpp:318
 #, kde-format
 msgctxt "@action"
 msgid "Pick Up or Set Down Focus"
-msgstr "Fokusa kārts paņemšana un nolikšana"
+msgstr "Paņemt vai nolikt fokusā esošo kārti"
 
 #: mainwindow.cpp:426
 #, kde-format
@@ -1032,7 +1032,7 @@ msgstr "Kāršu kava"
 #: mainwindow.cpp:428
 #, kde-format
 msgid "Select a card deck"
-msgstr "Izvēlēties kāršu kavu"
+msgstr "Atlasiet kāršu kavu"
 
 #: mainwindow.cpp:434
 #, kde-format
@@ -1065,8 +1065,8 @@ msgid ""
 "Are you sure you want to hide the menubar? The current shortcut to show it "
 "again is %1."
 msgstr ""
-"Vai tiešām vēlies paslēpt izvēļņu joslu? Pašreizējais īsceļš, lai to atkal "
-"parādītu, ir „%1“."
+"Vai tiešām vēlies paslēpt izvēļņu joslu? Pašreizējā saīsne tās atkārtotai "
+"parādīšanai ir %1."
 
 #: mainwindow.cpp:702
 #, kde-format
@@ -1077,7 +1077,7 @@ msgstr "Paslēpt izvēļņu joslu"
 #: mainwindow.cpp:795
 #, kde-format
 msgid "Downloading file failed: %1"
-msgstr "Datnes lejupielāde neizdevās: %1."
+msgstr "Datnes lejupielāde neizdevās: %1"
 
 #: mainwindow.cpp:801
 #, kde-format
@@ -1114,7 +1114,7 @@ msgstr "Saglabāt spēli"
 #: mainwindow.cpp:904
 #, kde-format
 msgid "Error opening file for writing. Saving failed."
-msgstr "Kļūda atverot datni rakstīšanai. Saglabāšana neizdevās."
+msgstr "Kļūda, atverot datni rakstīšanai. Saglabāšana neizdevās."
 
 #: mainwindow.cpp:909
 #, kde-format
@@ -1124,7 +1124,7 @@ msgstr "Neizdevās izveidot pagaidu datni. Saglabāšana neizdevās."
 #: mainwindow.cpp:925
 #, kde-format
 msgid "Error uploading file. Saving failed: %1"
-msgstr "Kļūda augšupielādējot datni. Saglabāšana neizdevās: %1"
+msgstr "Kļūda, augšupielādējot datni. Saglabāšana neizdevās: %1"
 
 #: mainwindow.cpp:949
 #, kde-format
@@ -1140,7 +1140,7 @@ msgstr "Mod3"
 
 #: normandy.cpp:166
 msgid "Normandy"
-msgstr ""
+msgstr "Normandija"
 
 #: numbereddealdialog.cpp:36
 #, kde-format
@@ -1168,31 +1168,31 @@ msgstr "Vienkārši Simons"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Spider &Options"
-msgstr "&Zirnekļa iespējas"
+msgstr "&Zirnekļa opcijas"
 
 #: spider.cpp:133
 #, kde-format
 msgctxt "@item:inmenu spider option"
 msgid "1 Suit (Easy)"
-msgstr "Viens komplekts (viegli)"
+msgstr "1 masts (viegli)"
 
 #: spider.cpp:134
 #, kde-format
 msgctxt "@item:inmenu spider option"
 msgid "2 Suits (Medium)"
-msgstr "Divi komplekti (vidēji)"
+msgstr "2 masti (vidēji)"
 
 #: spider.cpp:135
 #, kde-format
 msgctxt "@item:inmenu spider option"
 msgid "3 Suits (Hard)"
-msgstr "Trīs komplekti (grūti)"
+msgstr "3 masti (grūti)"
 
 #: spider.cpp:136
 #, kde-format
 msgctxt "@item:inmenu spider option"
 msgid "4 Suits (Very Hard)"
-msgstr "Četri komplekti (ļoti grūti)"
+msgstr "4 masti (ļoti grūti)"
 
 #: spider.cpp:469
 msgid "Spider"
@@ -1200,19 +1200,19 @@ msgstr "Zirneklis"
 
 #: spider.cpp:472
 msgid "Spider (1 Suit)"
-msgstr "Zirneklis (viens komplekts)"
+msgstr "Zirneklis (1 masts)"
 
 #: spider.cpp:473
 msgid "Spider (2 Suit)"
-msgstr "Zirneklis (divi komplekti)"
+msgstr "Zirneklis (2 masti)"
 
 #: spider.cpp:474
 msgid "Spider (3 Suit)"
-msgstr "Zirneklis (trīs komplekti)"
+msgstr "Zirneklis (3 masti)"
 
 #: spider.cpp:475
 msgid "Spider (4 Suit)"
-msgstr "Zirneklis (četri komplekti)"
+msgstr "Zirneklis (4 masti)"
 
 #: statisticsdialog.cpp:61
 #, kde-format
@@ -1257,31 +1257,31 @@ msgstr "Spēle:"
 #: statisticsdialog.ui:66
 #, kde-format
 msgid "Longest winning streak:"
-msgstr "Visvairāk pēc kārtas uzvarētu spēļu:"
+msgstr "Garākā uzvaru sērija:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: statisticsdialog.ui:73
 #, kde-format
 msgid "Games played:"
-msgstr "Spēlētas spēles:"
+msgstr "Nospēlētās spēles:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel8)
 #: statisticsdialog.ui:90
 #, kde-format
 msgid "Longest losing streak:"
-msgstr "Visvairāk pēc kārtas zaudētu spēļu:"
+msgstr "Garākā zaudējumu sērija:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: statisticsdialog.ui:107
 #, kde-format
 msgid "Games won:"
-msgstr "Uzvarētas spēles:"
+msgstr "Uzvarētās spēles:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: statisticsdialog.ui:124
 #, kde-format
 msgid "Current streak:"
-msgstr "Pašreizējais stāvoklis:"
+msgstr "Pašreizējā sērija:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: statisticsdialog.ui:138
