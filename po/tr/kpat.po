@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-15 00:42+0000\n"
-"PO-Revision-Date: 2026-10-17 20:05+0300\n"
+"PO-Revision-Date: 2026-12-29 23:30+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -138,7 +138,7 @@ msgstr "Uyuşan Takım"
 #, kde-format
 msgctxt "@item:inmenu build sequence"
 msgid "Rank"
-msgstr "Rütbe"
+msgstr "Değer"
 
 #: bakersdozen.cpp:238 bakersdozen.cpp:241
 msgid "Baker's Dozen"
@@ -282,7 +282,7 @@ msgstr "Kuşatma Silahları"
 
 #: castle.cpp:327
 msgid "Stronghold"
-msgstr "Müstahkem Mevkii"
+msgstr "Müstahkem Mevki"
 
 #: castle.cpp:328
 msgid "Castle (Custom)"
@@ -322,7 +322,7 @@ msgstr "Kuşatma Silahları"
 #, kde-format
 msgctxt "@item:inmenu preset"
 msgid "Stronghold"
-msgstr "Müstahkem Mevkii"
+msgstr "Müstahkem Mevki"
 
 #: castle.cpp:380 freecell.cpp:365
 #, kde-format
@@ -535,7 +535,7 @@ msgstr "Forecell"
 
 #: freecell.cpp:315
 msgid "Seahaven Towers"
-msgstr "Deniz Sığınak Kuleleri"
+msgstr "Deniz Sığınağı Kuleleri"
 
 #: freecell.cpp:316
 msgid "Freecell (Custom)"
@@ -614,13 +614,13 @@ msgstr "Klondike &Seçenekleri"
 #, kde-format
 msgctxt "@item:inmenu klondike option"
 msgid "Draw 1"
-msgstr "Çizim 1"
+msgstr "1 Kart Çek"
 
 #: klondike.cpp:137
 #, kde-format
 msgctxt "@item:inmenu klondike option"
 msgid "Draw 3"
-msgstr "Çizim 3"
+msgstr "3 Kart Çek"
 
 #: klondike.cpp:313
 msgid "Klondike"
@@ -628,17 +628,17 @@ msgstr "Klondike"
 
 #: klondike.cpp:316
 msgid "Klondike (Draw 1)"
-msgstr "Klondike (Çizim 1)"
+msgstr "Klondike (1 Kart Çekmeli)"
 
 #: klondike.cpp:317
 msgid "Klondike (Draw 3)"
-msgstr "Klondike (Çizim 3)"
+msgstr "Klondike (3 Kart Çekmeli)"
 
 #. i18n: ectx: Menu (move)
 #: kpatui.rc:23
 #, kde-format
 msgid "Move"
-msgstr "Düzen"
+msgstr "Hamle"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: kpatui.rc:42
@@ -735,7 +735,7 @@ msgstr "Marcus Meissner"
 #: main.cpp:103
 #, kde-format
 msgid "Shuffle algorithm for game numbers"
-msgstr "Algoritmayı oyun numaraları için karıştır"
+msgstr "Oyun numaraları için karıştırma algoritması"
 
 #: main.cpp:104
 #, kde-format
@@ -830,12 +830,12 @@ msgstr "Michael Lang"
 #: main.cpp:120
 #, kde-format
 msgid "Try to find a solution to the given savegame"
-msgstr "Verilen örneğe bir çözüm bulmaya çalış"
+msgstr "Verilen kayıtlı oyuna bir çözüm bulmaya çalış"
 
 #: main.cpp:121
 #, kde-format
 msgid "Dealer to solve (debug)"
-msgstr "Çözülecek dağıtıcı (hata ayıklama)"
+msgstr "Çözülecek dağıtım (hata ayıklama)"
 
 #: main.cpp:122
 #, kde-format
@@ -893,7 +893,7 @@ msgstr "Yeni &El"
 #, kde-format
 msgctxt "@action Start a game by giving its particular number"
 msgid "New &Numbered Deal…"
-msgstr "Yeni Numaralı El"
+msgstr "Yeni &Numaralı El…"
 
 #: mainwindow.cpp:169
 #, kde-format
@@ -926,13 +926,13 @@ msgctxt ""
 "@action Take one or more cards from the deck, flip them, and place them in "
 "play"
 msgid "Dra&w"
-msgstr "Çi&z"
+msgstr "Kart Çe&k"
 
 #: mainwindow.cpp:232
 #, kde-format
 msgctxt "@action Deal a new row of cards from the deck"
 msgid "Dea&l Row"
-msgstr "Şimdi &Dağıt"
+msgstr "Sıra &Dağıt"
 
 #: mainwindow.cpp:237
 #, kde-format
@@ -950,7 +950,7 @@ msgstr "Bıra&k"
 #, kde-format
 msgctxt "@option:check"
 msgid "&Enable Autodrop"
-msgstr "Kendiliğnden bırakmayı &etkinleştir"
+msgstr "Kendiliğinden bırakmayı &etkinleştir"
 
 #: mainwindow.cpp:254
 #, kde-format
@@ -968,7 +968,7 @@ msgstr "Sesleri çal"
 #, kde-format
 msgctxt "@option:check"
 msgid "&Remember State on Exit"
-msgstr "Durumu &anımsa ve çık"
+msgstr "Çıkışta durumu &anımsa"
 
 #: mainwindow.cpp:281
 #, kde-format
@@ -1131,8 +1131,8 @@ msgstr "Dosya yüklenirken hata. Kayıt başarısız: %1"
 #, kde-format
 msgid "1 move"
 msgid_plural "%1 moves"
-msgstr[0] "%1. hamle"
-msgstr[1] "%1. hamle"
+msgstr[0] "1 hamle"
+msgstr[1] "%1 hamle"
 
 #: mod3.cpp:218
 msgid "Mod3"
