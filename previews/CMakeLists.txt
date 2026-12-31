@@ -13,5 +13,6 @@ install( FILES
    17.png
    18.png
    19.png
+   60.png
    DESTINATION  ${KDE_INSTALL_DATADIR}/kpat/previews
 )
